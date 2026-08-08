@@ -1,0 +1,93 @@
+{
+  "file": "benchmark/theorem_variants.csv",
+  "columns": [
+    {
+      "name": "theorem_name",
+      "description": "Original theorem title from the source collection."
+    },
+    {
+      "name": "cleaned_theorem_name",
+      "description": "Normalized canonical theorem title used as the benchmark label."
+    },
+    {
+      "name": "field",
+      "description": "Broad mathematical field label."
+    },
+    {
+      "name": "subfield",
+      "description": "More specific mathematical subfield label."
+    },
+    {
+      "name": "selected_family",
+      "description": "Top-level benchmark family for coarse reporting."
+    },
+    {
+      "name": "theorem_shape",
+      "description": "High-level structural type of the theorem statement."
+    },
+    {
+      "name": "expression_type",
+      "description": "Formula/expression modality of the statement."
+    },
+    {
+      "name": "short_statement",
+      "description": "Short natural-language statement of the canonical theorem."
+    },
+    {
+      "name": "canonical_formula_or_condition",
+      "description": "Canonical formula or defining condition used as the theorem anchor."
+    },
+    {
+      "name": "required_assumptions",
+      "description": "Assumptions needed for the canonical theorem statement to hold."
+    },
+    {
+      "name": "wikipedia_title",
+      "description": "Source page title for attribution."
+    },
+    {
+      "name": "wikipedia_url",
+      "description": "Source page URL for attribution."
+    },
+    {
+      "name": "variant_id",
+      "description": "Stable public identifier for the transformed benchmark row."
+    },
+    {
+      "name": "family",
+      "description": "Additional public family/grouping label."
+    },
+    {
+      "name": "original_formula",
+      "description": "Canonical/source-side theorem formula before transformation."
+    },
+    {
+      "name": "variant_formula",
+      "description": "Transformed theorem formula used as benchmark input."
+    },
+    {
+      "name": "latex_math_representation",
+      "description": "LaTeX-renderable math representation of the transformed formula."
+    },
+    {
+      "name": "transformation_pipeline",
+      "description": "Public description of the transformation family/pipeline applied to the theorem condition."
+    },
+    {
+      "name": "difficulty_level",
+      "description": "Bucketed public difficulty label."
+    },
+    {
+      "name": "validity_label",
+      "description": "High-level validity label for the transformed row."
+    },
+    {
+      "name": "validation_type",
+      "description": "High-level validation category supporting the transformed row."
+    },
+    {
+      "name": "inverse_mapping_to_original",
+      "description": "Public note describing how the transformed representation maps back to the canonical theorem form."
+    }
+  ]
+}

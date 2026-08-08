@@ -1,0 +1,189 @@
+{
+  "source_csv": "benchmark/theorem_variants.csv",
+  "rows_total_intersection_pool": 6480,
+  "unique_theorems_intersection": 160,
+  "sample_csv": "evaluation_panels/shared_known_intersection_all4_960.csv",
+  "rows": 960,
+  "unique_theorems_in_sample": 160,
+  "per_theorem_cap": 6,
+  "seed": 20260513,
+  "intersection_models": [
+    "gpt-oss:120b-cloud",
+    "qwen3-coder:480b-cloud",
+    "gemma3:12b-cloud",
+    "gemma3:27b-cloud"
+  ],
+  "max_rows_per_theorem_in_sample": 6,
+  "complexity_track_counts": {
+    "complex": 485,
+    "simple": 475
+  },
+  "difficulty_level_counts": {
+    "hard": 373,
+    "very_hard": 325,
+    "easy": 135,
+    "medium": 127
+  },
+  "selected_family_counts": {
+    "Analysis": 504,
+    "Algebra / Linear Algebra": 180,
+    "Probability / Information Theory": 156,
+    "Number Theory": 78,
+    "Combinatorics / Graph Theory": 42
+  },
+  "theorem_shape_counts": {
+    "equality": 588,
+    "scalar_inequality": 168,
+    "probability_bound": 60,
+    "norm_inequality": 42,
+    "congruence": 24,
+    "matrix_condition": 24,
+    "convergence": 18,
+    "graph_condition": 18,
+    "existence": 12,
+    "entropy_information_bound": 6
+  },
+  "expression_type_counts": {
+    "equation": 684,
+    "inequality": 240,
+    "formula": 24,
+    "none": 12
+  },
+  "transform_bucket_counts": {
+    "proof_intermediate": 415,
+    "counting_combinatorial": 135,
+    "probabilistic_distributional": 128,
+    "optimization_projection": 125,
+    "other_structural": 62,
+    "operator_functional": 55,
+    "integral_transform": 28,
+    "residual_nonnegativity": 10,
+    "characterization_iff": 2
+  },
+  "surface_form_counts": {
+    "symbolic": 749,
+    "mixed": 211
+  },
+  "top_theorems_by_rows": [
+    {
+      "canonical_name": "Cauchy–Hadamard theorem",
+      "rows": 6
+    },
+    {
+      "canonical_name": "Minkowski inequality",
+      "rows": 6
+    },
+    {
+      "canonical_name": "Whitney extension theorem",
+      "rows": 6
+    },
+    {
+      "canonical_name": "Morera's theorem",
+      "rows": 6
+    },
+    {
+      "canonical_name": "Mean value theorem",
+      "rows": 6
+    },
+    {
+      "canonical_name": "Pythagorean theorem",
+      "rows": 6
+    },
+    {
+      "canonical_name": "Lagrange's identity",
+      "rows": 6
+    },
+    {
+      "canonical_name": "Weierstrass preparation theorem",
+      "rows": 6
+    },
+    {
+      "canonical_name": "Uniform boundedness principle",
+      "rows": 6
+    },
+    {
+      "canonical_name": "Uniform limit theorem",
+      "rows": 6
+    },
+    {
+      "canonical_name": "Ratio test",
+      "rows": 6
+    },
+    {
+      "canonical_name": "Hensel's lemma",
+      "rows": 6
+    },
+    {
+      "canonical_name": "Jensen's inequality",
+      "rows": 6
+    },
+    {
+      "canonical_name": "Fundamental theorem of algebra",
+      "rows": 6
+    },
+    {
+      "canonical_name": "Bernoulli's inequality",
+      "rows": 6
+    },
+    {
+      "canonical_name": "Paley–Zygmund inequality",
+      "rows": 6
+    },
+    {
+      "canonical_name": "De Moivre's formula",
+      "rows": 6
+    },
+    {
+      "canonical_name": "Lebesgue's density theorem",
+      "rows": 6
+    },
+    {
+      "canonical_name": "Factor theorem",
+      "rows": 6
+    },
+    {
+      "canonical_name": "Binet–Cauchy identity",
+      "rows": 6
+    },
+    {
+      "canonical_name": "Min-max theorem",
+      "rows": 6
+    },
+    {
+      "canonical_name": "Cauchy's integral theorem",
+      "rows": 6
+    },
+    {
+      "canonical_name": "General Leibniz rule",
+      "rows": 6
+    },
+    {
+      "canonical_name": "Glivenko–Cantelli theorem",
+      "rows": 6
+    },
+    {
+      "canonical_name": "Law of large numbers",
+      "rows": 6
+    },
+    {
+      "canonical_name": "Sum of two squares theorem",
+      "rows": 6
+    },
+    {
+      "canonical_name": "Gradient theorem",
+      "rows": 6
+    },
+    {
+      "canonical_name": "Sylvester's law of inertia",
+      "rows": 6
+    },
+    {
+      "canonical_name": "Ptolemy's inequality",
+      "rows": 6
+    },
+    {
+      "canonical_name": "Law of total probability",
+      "rows": 6
+    }
+  ]
+}

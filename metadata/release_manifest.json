@@ -1,0 +1,143 @@
+{
+  "release_name": "TREAT Dataset Release",
+  "repository_name": "TREAT",
+  "release_version": "v1.0.1-public-sanitized",
+  "release_date": "2026-08-08",
+  "files": [
+    {
+      "relative_path": "raw/raw_theorem_pages.jsonl",
+      "format": "jsonl",
+      "bytes": 43649815,
+      "sha256": "6b002898d2487c080ec7f274891eb05d3d6bad601960535a80fc803cb69c4206",
+      "rows": 2456
+    },
+    {
+      "relative_path": "benchmark/theorem_variants.csv",
+      "format": "csv",
+      "bytes": 34080968,
+      "sha256": "dd33ba080c8aa12bb88d8ddde8a72c9b4013fe4365e0c67e47c01ae7f671aacf",
+      "rows": 29900,
+      "columns": [
+        "theorem_name",
+        "cleaned_theorem_name",
+        "field",
+        "subfield",
+        "selected_family",
+        "theorem_shape",
+        "expression_type",
+        "short_statement",
+        "canonical_formula_or_condition",
+        "required_assumptions",
+        "wikipedia_title",
+        "wikipedia_url",
+        "variant_id",
+        "family",
+        "original_formula",
+        "variant_formula",
+        "latex_math_representation",
+        "transformation_pipeline",
+        "difficulty_level",
+        "validity_label",
+        "validation_type",
+        "inverse_mapping_to_original"
+      ]
+    },
+    {
+      "relative_path": "catalog/benchmark_catalog.csv",
+      "format": "csv",
+      "bytes": 252558,
+      "sha256": "fc313a0895a17cbb5769eab0b205b1faff3e5af19f88ca7c920635d3f37edd19",
+      "rows": 737,
+      "columns": [
+        "canonical_name",
+        "field",
+        "subfield",
+        "selected_family",
+        "theorem_shape",
+        "expression_type",
+        "formula_seed",
+        "short_statement",
+        "reference_aliases"
+      ]
+    },
+    {
+      "relative_path": "catalog/canonical_formula_pool_benchmark.csv",
+      "format": "csv",
+      "bytes": 404732,
+      "sha256": "56e600442967ab50ce6968fa3750ae7c5867770a66a28ba37cbfbac0d52c1916",
+      "rows": 1034,
+      "columns": [
+        "canonical_name",
+        "field",
+        "subfield",
+        "result_type",
+        "canonical_formula",
+        "canonical_formula_relation_type",
+        "raw_url",
+        "raw_fullurl",
+        "short_statement"
+      ]
+    },
+    {
+      "relative_path": "evaluation_panels/shared_known_intersection_all4_960.csv",
+      "format": "csv",
+      "bytes": 1002521,
+      "sha256": "c36dbe980f2a9759c3ca93dad6e16b67e4a137fabd0bed6b14b828e0fa0728a1",
+      "rows": 960,
+      "columns": [
+        "item_id",
+        "canonical_name",
+        "formula_latex",
+        "field",
+        "subfield",
+        "selected_family",
+        "family",
+        "theorem_shape",
+        "expression_type",
+        "short_statement",
+        "canonical_formula_or_condition",
+        "required_assumptions",
+        "wikipedia_title",
+        "wikipedia_url",
+        "variant_id",
+        "difficulty_level",
+        "validation_type",
+        "validity_label",
+        "transformation_pipeline",
+        "inverse_mapping_to_original",
+        "transform_bucket",
+        "surface_form"
+      ]
+    },
+    {
+      "relative_path": "evaluation_panels/shared_known_intersection_all4_960_summary.json",
+      "format": "json",
+      "bytes": 4061,
+      "sha256": "28f502c8b25d0266f5d03640d18b14d16dc396a494c5376062e3c4c7e04839c6"
+    }
+  ],
+  "benchmark_summary": {
+    "rows": 29900,
+    "unique_theorems": 737,
+    "selected_family_counts": {
+      "Combinatorics / Graph Theory": 2240,
+      "Analysis": 13440,
+      "Probability / Information Theory": 5800,
+      "Number Theory": 4320,
+      "Algebra / Linear Algebra": 4100
+    },
+    "difficulty_level_counts": {
+      "hard": 11680,
+      "very_hard": 9984,
+      "easy": 4235,
+      "medium": 4001
+    }
+  },
+  "catalog_summary": {
+    "benchmark_catalog_rows": 737,
+    "canonical_formula_pool_benchmark_rows": 1034
+  },
+  "evaluation_panel_summary": {
+    "shared_known_intersection_all4_rows": 960
+  }
+}

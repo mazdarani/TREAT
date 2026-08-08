@@ -1,0 +1,41 @@
+{
+  "file": "catalog/canonical_formula_pool_benchmark.csv",
+  "columns": [
+    {
+      "name": "canonical_name",
+      "description": "Canonical theorem/result name."
+    },
+    {
+      "name": "field",
+      "description": "Broad mathematical field label."
+    },
+    {
+      "name": "subfield",
+      "description": "More specific mathematical subfield label."
+    },
+    {
+      "name": "result_type",
+      "description": "Type of mathematical result where available."
+    },
+    {
+      "name": "canonical_formula",
+      "description": "Canonical formula or condition for the result."
+    },
+    {
+      "name": "canonical_formula_relation_type",
+      "description": "Relation type expressed by the canonical formula."
+    },
+    {
+      "name": "raw_url",
+      "description": "Source URL for attribution."
+    },
+    {
+      "name": "raw_fullurl",
+      "description": "Full source URL for attribution."
+    },
+    {
+      "name": "short_statement",
+      "description": "Short natural-language statement of the canonical theorem."
+    }
+  ]
+}

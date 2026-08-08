@@ -1,0 +1,41 @@
+{
+  "file": "catalog/benchmark_catalog.csv",
+  "columns": [
+    {
+      "name": "canonical_name",
+      "description": "Canonical theorem/result name."
+    },
+    {
+      "name": "field",
+      "description": "Broad mathematical field label."
+    },
+    {
+      "name": "subfield",
+      "description": "More specific mathematical subfield label."
+    },
+    {
+      "name": "selected_family",
+      "description": "Top-level benchmark family for coarse reporting."
+    },
+    {
+      "name": "theorem_shape",
+      "description": "High-level structural type of the theorem statement."
+    },
+    {
+      "name": "expression_type",
+      "description": "Formula/expression modality of the statement."
+    },
+    {
+      "name": "formula_seed",
+      "description": "Representative canonical formula seed for the theorem entry."
+    },
+    {
+      "name": "short_statement",
+      "description": "Short natural-language statement of the canonical theorem."
+    },
+    {
+      "name": "reference_aliases",
+      "description": "Known aliases or related source titles when available."
+    }
+  ]
+}

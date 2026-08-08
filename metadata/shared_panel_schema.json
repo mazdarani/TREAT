@@ -1,0 +1,93 @@
+{
+  "file": "evaluation_panels/shared_known_intersection_all4_960.csv",
+  "columns": [
+    {
+      "name": "item_id",
+      "description": "Stable public identifier for the evaluation-panel item."
+    },
+    {
+      "name": "canonical_name",
+      "description": "Canonical theorem/result name."
+    },
+    {
+      "name": "formula_latex",
+      "description": "LaTeX formula shown for the panel item."
+    },
+    {
+      "name": "field",
+      "description": "Broad mathematical field label."
+    },
+    {
+      "name": "subfield",
+      "description": "More specific mathematical subfield label."
+    },
+    {
+      "name": "selected_family",
+      "description": "Top-level benchmark family for coarse reporting."
+    },
+    {
+      "name": "family",
+      "description": "Additional public family/grouping label."
+    },
+    {
+      "name": "theorem_shape",
+      "description": "High-level structural type of the theorem statement."
+    },
+    {
+      "name": "expression_type",
+      "description": "Formula/expression modality of the statement."
+    },
+    {
+      "name": "short_statement",
+      "description": "Short natural-language statement of the canonical theorem."
+    },
+    {
+      "name": "canonical_formula_or_condition",
+      "description": "Canonical formula or defining condition used as the theorem anchor."
+    },
+    {
+      "name": "required_assumptions",
+      "description": "Assumptions needed for the canonical theorem statement to hold."
+    },
+    {
+      "name": "wikipedia_title",
+      "description": "Source page title for attribution."
+    },
+    {
+      "name": "wikipedia_url",
+      "description": "Source page URL for attribution."
+    },
+    {
+      "name": "variant_id",
+      "description": "Stable public identifier for the transformed benchmark row."
+    },
+    {
+      "name": "difficulty_level",
+      "description": "Bucketed public difficulty label."
+    },
+    {
+      "name": "validation_type",
+      "description": "High-level validation category supporting the transformed row."
+    },
+    {
+      "name": "validity_label",
+      "description": "High-level validity label for the transformed row."
+    },
+    {
+      "name": "transformation_pipeline",
+      "description": "Public description of the transformation family/pipeline applied to the theorem condition."
+    },
+    {
+      "name": "inverse_mapping_to_original",
+      "description": "Public note describing how the transformed representation maps back to the canonical theorem form."
+    },
+    {
+      "name": "transform_bucket",
+      "description": "Coarse public transformation bucket."
+    },
+    {
+      "name": "surface_form",
+      "description": "Whether the panel item is symbolic or mixed symbolic/prose."
+    }
+  ]
+}

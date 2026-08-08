@@ -1,0 +1,29 @@
+{
+  "file": "raw/raw_theorem_pages.jsonl",
+  "record_keys": [
+    {
+      "name": "title",
+      "description": "Scraped theorem/page title."
+    },
+    {
+      "name": "url",
+      "description": "Scraped page URL."
+    },
+    {
+      "name": "category_path",
+      "description": "Category path observed during scraping."
+    },
+    {
+      "name": "extract",
+      "description": "Scraped textual extract/content snippet."
+    },
+    {
+      "name": "fullurl",
+      "description": "Fully resolved page URL."
+    },
+    {
+      "name": "categories",
+      "description": "Category labels attached to the scraped page."
+    }
+  ]
+}
