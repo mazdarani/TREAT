@@ -34,6 +34,13 @@ TREAT/
   evaluation_panels/
     shared_known_intersection_all4_960.csv
     shared_known_intersection_all4_960_summary.json
+  reproducibility/
+    README.md
+    source_snapshot.md
+    model_provenance.csv
+    recognition_prompt.txt
+    familiarity_prompt.txt
+    paired_significance.py
   metadata/
     benchmark_catalog_schema.json
     benchmark_schema.json
@@ -56,6 +63,8 @@ This file contains the raw scraped theorem/page collection that served as the in
 - Format: JSON Lines
 - Records: 2,456
 - Role: upstream source archive
+- Frozen: March 27, 2026
+- SHA-256: `6b002898d2487c080ec7f274891eb05d3d6bad601960535a80fc803cb69c4206`
 
 Typical record fields include:
 
@@ -66,7 +75,7 @@ Typical record fields include:
 - `fullurl`
 - `categories`
 
-This file should be understood as a source artifact rather than a benchmark-ready dataset. It contains a mixture of directly useful theorem pages and pages that required later filtering, normalization, or exclusion.
+This is the exact preserved source text used by the project, not a reconstruction from current Wikipedia pages. It contains a mixture of directly useful theorem pages and pages later filtered, normalized, or excluded. Page revision IDs were not retained; see [`reproducibility/source_snapshot.md`](reproducibility/source_snapshot.md) for the precise reproducibility boundary.
 
 ### 2. Final Benchmark
 
@@ -150,6 +159,12 @@ This panel is included because it is substantially easier to inspect and share t
 The associated summary file is:
 
 - `evaluation_panels/shared_known_intersection_all4_960_summary.json`
+
+## Reproducibility and Model Use
+
+The [`reproducibility/`](reproducibility/) directory documents the frozen source snapshot, model roles and retained identifiers, construction and evaluation provenance, prompt contracts, six exact-correctness outcome vectors, and dependency-free paired-test code.
+
+The public artifacts support data inspection, integrity verification, panel-level rescoring, and reproduction of the reported paired tests. They do not claim bit-for-bit regeneration of commercial-model outputs; immutable provider snapshots, exact access dates, decoding settings, and complete construction traces were not retained.
 
 ## Benchmark File Structure
 

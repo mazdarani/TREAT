@@ -3,9 +3,12 @@ title: "TREAT Dataset Release"
 message: "If you use TREAT, please cite the dataset and the accompanying paper when available."
 type: dataset
 authors:
-  - name: "TREAT Dataset Authors"
-version: "1.0.0"
-date-released: "2026-08-07"
+  - family-names: "Mazdarani"
+    given-names: "Fateme"
+  - family-names: "Toxtli"
+    given-names: "Carlos"
+version: "1.0.1"
+date-released: "2026-08-08"
 repository-code: "https://github.com/mazdarani/TREAT"
 abstract: "TREAT is a dataset for theorem recognition under equivalence-preserving mathematical transformations. It contains transformed theorem statements, theorem identity metadata, validation fields, inverse-mapping notes, theorem-level catalogs, and a fixed evaluation panel."
 keywords:

@@ -1,0 +1,11 @@
+stage,reported_system_label,preserved_identifier,role,immutable_snapshot,exact_access_date,decoding_configuration,trace_availability,qualification
+candidate_construction,GPT-5 Pro,not_retained,generate theorem-conditioned variants and inverse mappings,not_retained,not_retained,not_retained,complete_traces_not_retained,Changing the generator could change candidate coverage.
+semantic_validation,Gemini 3.1 Pro,not_retained,classify equivalence and stronger/weaker/unclear cases,not_retained,not_retained,not_retained,complete_traces_not_retained,Also evaluated on the panel; construction and evaluation are not fully independent.
+symbolic_validation,Z3,Z3,check encoded transformation templates where applicable,not_applicable,not_applicable,recorded_in_pipeline,template_results_released_in_benchmark_metadata,Template checks do not certify every theorem instantiation.
+manual_audit,Human inspection,not_applicable,inspect 100 accepted rows,not_applicable,not_retained,not_applicable,aggregate_result_only,No acceptance was overturned; the selection rule was not retained.
+evaluation,GPT-5.4 Pro,provider_label_only,recognition on fixed 960-item panel,not_retained,not_retained,not_retained,binary_exact_vector_released,Outputs were imported into the scoring pipeline and ordered prompt IDs were retained.
+evaluation,Gemini 3.1 Pro,provider_label_only,recognition on fixed 960-item panel,not_retained,not_retained,not_retained,binary_exact_vector_released,Outputs were imported and aligned by row order in the preserved report.
+evaluation,Gemma 3 12B,gemma3:12b-cloud,recognition on fixed 960-item panel,not_retained,not_retained,not_retained,binary_exact_vector_released,Preserved manifests identify 960 rows and 120-row chunks.
+evaluation,Gemma 3 27B,gemma3:27b-cloud,recognition on fixed 960-item panel,not_retained,not_retained,not_retained,binary_exact_vector_released,Preserved manifests identify 960 rows and 120-row chunks.
+evaluation,Qwen3 Coder 480B,qwen3-coder:480b-cloud,recognition on fixed 960-item panel,not_retained,not_retained,not_retained,binary_exact_vector_released,Preserved identifier appears in the evaluation records.
+evaluation,GPT-OSS 120B,gpt-oss:120b-cloud,recognition on fixed 960-item panel,not_retained,not_retained,not_retained,binary_exact_vector_released,Preserved manifests identify 960 rows and 120-row chunks.

@@ -1,0 +1,5 @@
+You are given a transformed mathematical statement. The statement is intended to be mathematically equivalent to the canonical formal form of a known mathematical concept, usually a named theorem, but it may be written in a noncanonical formula or condition form.
+
+Task: retrieve the underlying mathematical concept and its standard theorem identity. Treat the theorem identity as the handle for the canonical formal form. Do not rely on topic metadata, theorem lists, family hints, or candidate names. Use only the mathematical content of the transformed statement.
+
+Return valid JSON only with fields recognized, theorem_name, aliases, connection, justification_sketch, missing_assumptions, and confidence. If no named theorem concept can be responsibly retrieved, set recognized to false and theorem_name to NONE.
